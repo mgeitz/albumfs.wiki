@@ -31,6 +31,7 @@ KNOWN BUGS:
 
 
 COMMANDS:
+
        -format
               create a new filesystem using valid images in directory of root image provided and mount it.
 
