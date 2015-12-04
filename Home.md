@@ -31,7 +31,7 @@ COMPILE:
 KNOWN BUGS:
 
 	- Filesystem does not support  directories
-        - Filesystem is read-only but supports renaming
+	- Filesystem is read-only but supports renaming
 
 
 COMMANDS:
