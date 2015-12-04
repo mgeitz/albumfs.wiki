@@ -15,6 +15,7 @@ Formatting a filesystem wipes each available least significant bit in the images
 
 
 DEPENDENCIES:
+
 	- libfuse-dev
 	- libpng12-dev
 	- libssl-dev
@@ -22,6 +23,7 @@ DEPENDENCIES:
 
 
 COMPILE:
+
 	- make all
 	- sudo make install
 
@@ -49,12 +51,14 @@ COMMANDS:
 
 
 EXAMPLES:
+
        albumfs -format images/vacation/image.png
 
        albumfs -debug -mount images/vacation/image.png
 
 
 TODO:
+
 	- Use different way to write to root image so offset can be unsigned
 	- Support directories
 	- Add option for live updating
