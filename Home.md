@@ -14,7 +14,7 @@ A filesystem requires a name, key, root image, and storage images.  To access a 
 Formatting a filesystem wipes each available least significant bit in the images provided, similarly removing a file wipes its data and shifts the filesystem if there is a hole.  All files in the filesystem have permissions of 644 and cannot be edited, but can be read, renamed, deleted, and copied.
 
 
-###_DEPENDENCIES_
+**DEPENDENCIES**
 
 	- libfuse-dev
 	- libpng12-dev
@@ -22,19 +22,19 @@ Formatting a filesystem wipes each available least significant bit in the images
 	- pkg-config
 
 
-###_COMPILE_
+**COMPILE**
 
 	- make all
 	- sudo make install
 
 
-###_KNOWN BUGS_
+**KNOWN BUGS**
 
 	- Filesystem does not support  directories
 	- Filesystem is read-only but supports renaming
 
 
-###_COMMANDS_
+**COMMANDS**
 
        -format
               create a new filesystem using valid images in directory of root image provided and mount it.
@@ -52,14 +52,14 @@ Formatting a filesystem wipes each available least significant bit in the images
 	      echo command syntax and exit program.
 
 
-###_EXAMPLES_
+**EXAMPLES**
 
        albumfs -format images/vacation/image.png
 
        albumfs -debug -mount images/vacation/image.png
 
 
-###_TODO_
+**TODO**
 
 	- Use different way to write to root image so offset can be unsigned
 	- Support directories
