@@ -44,10 +44,6 @@ $ man albumfs
 ```
 
 
-### Known Issues
-* Filesystem does not support  directories
-
-
 ### Eventually
 * Use different way to write to root image so offset can be unsigned
 * Support directories
