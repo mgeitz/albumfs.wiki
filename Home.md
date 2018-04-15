@@ -59,6 +59,3 @@ $ albumfs -debug -mount images/vacation/image.png
 ```sh
 $ man albumfs
 ```
-
-### Contributing
-View the section on [how to contribute](./5.\ CONTRIBUTING.md)
