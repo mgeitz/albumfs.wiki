@@ -8,17 +8,34 @@ A filesystem requires a name, key, root image, and storage images.  To access a 
 
 Formatting a filesystem wipes each available least significant bit in the images provided, similarly removing a file wipes its data and shifts the filesystem if there is a hole.  All files in the filesystem have permissions of 644 and cannot be edited, but can be read, renamed, deleted, and copied.
 
+The [wiki](https://github.com/mgeitz/albumfs/wiki) contains an implementation summary and some additional details.
 
 ### Dependencies
-* libfuse-dev
-* libpng12-dev
-* libssl-dev
-* pkg-config
 
+#### Debian
+```sh
+$ apt-get install build-essential pkg-config libfuse-dev libpng-dev libssl-dev
+```
 
-### Compile
-* make all
-* sudo make install
+#### CentOS
+```sh
+$ yum group install "Development Tools"
+$ yum install fuse fuse-devel libpng libpng-devel openssl openssl-devel
+```
+
+### Getting Started
+
+#### Compile
+```sh
+$ make all
+$ sudo make install
+```
+
+#### Docker
+```sh
+$ docker-compose build albumfs
+$ docker-compose run --rm albumfs
+```
 
 
 ### Commands
@@ -31,8 +48,8 @@ Formatting a filesystem wipes each available least significant bit in the images
 | -debug	| enable bit by bit debug output. IO blocking from this output will cause the filesystem to operate very slowly.|
 | -help		| echo command syntax and exit program.|
 
+#### Examples
 
-### Examples
 ```sh
 $ albumfs -format images/vacation/image.png
 ```
@@ -43,8 +60,11 @@ $ albumfs -debug -mount images/vacation/image.png
 $ man albumfs
 ```
 
+### Contributing
 
-### Eventually
-* Use different way to write to root image so offset can be unsigned
-* Support directories
-* Add option for live updating
+* **Fork** the repo
+* **Clone** the repo locally
+* **Checkout** the `develop` branch
+* **Commit** your change [accordingly](https://github.com/torvalds/subsurface-for-dirk/blob/master/README#L92)
+* **Push** your change to your remote fork
+* Submit a **Pull request** against the develop branch
