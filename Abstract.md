@@ -1,2 +1,2 @@
-###Abstract
+### Abstract
 This application provides a mountable filesystem hidden and encrypted in an album of PNG images using least significant bit steganography.  The implementation is transparent to the user; once the filesystem is mounted it behaves normally through a file explorer providing the ability to read, write, and modify files directly to and from the PNG images without introducing additional complexities a normal filesystem would not have.
